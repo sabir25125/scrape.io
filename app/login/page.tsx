@@ -20,7 +20,7 @@ export default function LoginPage() {
           {/* Google Button Placeholder */}
           {/* Google Button Update */}
           <button
-            onClick={() => signIn("google")}
+            onClick={() => signIn("google", {callbackUrl: '/home'})}
             className="w-full flex items-center justify-between gap-3 px-4 py-3 border border-gray-300 rounded-md text-gray-700 bg-white hover:bg-gray-50 transition-colors font-medium"
           >
             <img
@@ -33,7 +33,7 @@ export default function LoginPage() {
 
           {/* LinkedIn Button Update */}
           <button
-            onClick={() => signIn("linkedin")}
+            onClick={() => signIn("linkedin", {callbackUrl: '/home'})}
             className="w-full flex items-center justify-between gap-3 px-4 py-3 border border-transparent rounded-md text-white bg-[#0A66C2] hover:bg-[#004182] transition-colors font-medium"
           >
             <svg
